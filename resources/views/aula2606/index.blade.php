@@ -29,7 +29,7 @@
         <td><a href="{{ route('aula2606.show', $item->id) }}"><button>Mostrar</button></a></td>
         <td><a href="{{ route('aula2606.edit', $item->id) }}"><button>Editar</button></a></td>
         <td>
-                <form action="{{route('aula4.destroy', $item->id)}}" method="post" name="delete">
+                <form action="{{route('aula2606.destroy', $item->id)}}" method="post" name="delete">
                     @method('DELETE')
                     <button type="submit" class="btn btn-danger" name="envia">Deletar</button>
                 </form>
